@@ -80,3 +80,10 @@ I'm working on building skills in hardware security, IoT analysis, and industria
 ---
 
 *This portfolio represents participation in authorized educational security competitions. Performance verified via NCL Scouting Report (ID: HQ20G47GV77B). This experience earned 16 hours of CompTIA-approved Continuing Education Units (CEUs).*
+
+
+## National Cyber League | Fall 2026
+
+I competed in the Fall 2026 Individual and Team Games through SANS.edu. My strongest area in the Individual Game was log analysis: I earned **300/300 points across three challenges**. My team also earned a SANS.edu course award.
+
+My takeaway was to keep notes I could actually use under time pressure. I tracked what I checked, what pointed me in the right direction, and how I verified the result. That made it easier to leave a dead end and come back without repeating the same work. It’s a habit I want to carry into incident response and digital forensics.
